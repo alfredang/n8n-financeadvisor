@@ -1,0 +1,17 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Playwright / tooling
+.playwright-mcp/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
